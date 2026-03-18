@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Personal Portfolio</title>
+		<meta name="description" content="Personal portfolio showcasing skills, projects and experience">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="logo" href="#">AK</a>
+				<nav class="nav">
+					<a href="#home">Home</a>
+					<a href="#about">About</a>
+					<a href="#skills">Skills</a>
+					<a href="#projects">Projects</a>
+					<a href="#contact">Contact</a>
+				</nav>
+				<button class="nav-toggle" aria-label="Toggle navigation">≡</button>
+			</div>
+		</header>
+
+		<main>
+			<section id="home" class="hero">
+				<div class="container hero-grid">
+					<div class="hero-text">
+						<h1>Hi, I'm Akshaya — Web Developer</h1>
+						<p class="lead">I build accessible, responsive web experiences focused on performance and clean design.</p>
+						<p class="cta">
+							<a class="btn" href="#projects">View Projects</a>
+							<a class="btn ghost" href="#contact">Contact Me</a>
+						</p>
+						<ul class="hero-meta">
+							<li><strong>Location:</strong> Bangalore, India</li>
+							<li><strong>Role:</strong> Frontend / Full-stack</li>
+						</ul>
+					</div>
+					<div class="hero-photo" aria-hidden="true">
+						<div class="avatar">AK</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="about" class="about container">
+				<h2>About Me</h2>
+				<p>I am a web developer with a passion for creating well-crafted, user-centered websites and apps. I have experience in HTML, CSS, JavaScript, and modern frameworks. I enjoy turning design challenges into intuitive interfaces and performant code.</p>
+				<h3>Education</h3>
+				<ul>
+					<li>Bachelor of Science in Computer Science — XYZ University</li>
+				</ul>
+				<h3>Experience</h3>
+				<ul>
+					<li>Frontend Developer — Company A (2022-present)</li>
+					<li>Web Developer Intern — Company B (2021-2022)</li>
+				</ul>
+			</section>
+
+			<section id="skills" class="skills container">
+				<h2>Skills</h2>
+				<div class="skill-grid">
+					<div class="skill">
+						<h4>HTML & CSS</h4>
+						<div class="progress"><span style="width:95%"></span></div>
+					</div>
+					<div class="skill">
+						<h4>JavaScript</h4>
+						<div class="progress"><span style="width:90%"></span></div>
+					</div>
+					<div class="skill">
+						<h4>React</h4>
+						<div class="progress"><span style="width:80%"></span></div>
+					</div>
+					<div class="skill">
+						<h4>Node.js</h4>
+						<div class="progress"><span style="width:75%"></span></div>
+					</div>
+				</div>
+			</section>
+
+			<section id="projects" class="projects container">
+				<h2>Projects</h2>
+				<div class="projects-grid">
+					<article class="project">
+						<h3>Project One</h3>
+						<p>A responsive single-page app demonstrating UI/UX and animations.</p>
+						<p class="tags">HTML · CSS · JavaScript</p>
+						<p><a class="btn small" href="#" target="_blank">Live</a> <a class="btn small ghost" href="#" target="_blank">Code</a></p>
+					</article>
+					<article class="project">
+						<h3>Project Two</h3>
+						<p>A CRUD app built with React and a Node.js API.</p>
+						<p class="tags">React · Node.js · Express</p>
+						<p><a class="btn small" href="#" target="_blank">Live</a> <a class="btn small ghost" href="#" target="_blank">Code</a></p>
+					</article>
+					<article class="project">
+						<h3>Project Three</h3>
+						<p>Performance-focused site with CI / CD and tests.</p>
+						<p class="tags">Performance · Testing</p>
+						<p><a class="btn small" href="#" target="_blank">Live</a> <a class="btn small ghost" href="#" target="_blank">Code</a></p>
+					</article>
+				</div>
+			</section>
+
+			<section id="contact" class="contact container">
+				<h2>Contact</h2>
+				<p>If you'd like to work together or have questions, send a message.</p>
+				<form id="contactForm">
+					<label>
+						<span>Name</span>
+						<input type="text" name="name" required>
+					</label>
+					<label>
+						<span>Email</span>
+						<input type="email" name="email" required>
+					</label>
+					<label>
+						<span>Message</span>
+						<textarea name="message" rows="5" required></textarea>
+					</label>
+					<p><button class="btn" type="submit">Send Message</button></p>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<p>© 2026 Akshaya — Built with care.</p>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
